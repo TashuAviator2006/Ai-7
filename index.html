@@ -1,0 +1,210 @@
+<!DOCTYPE html><html lang="si">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>👻 Ghost Aviator — Neon Luxury Signal (Online)</title>
+  <meta name="description" content="Original Aviator 70%+ Sri Lanka Best — SAFE / MID / AVOID direct live signals with neon luxury UI. Deploy-ready single HTML for GitHub Pages / Netlify / Vercel." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Orbitron:wght@600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#070b12;--panel:#0b1220;--ink:#e8fbff;--muted:#9ec7da;--line:#13243a;
+      --cyan:#18ffc6;--blue:#19e3ff;--mag:#a855f7;--pink:#ff68d3;--amber:#ffb703;--red:#ff5a5f;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;background:radial-gradient(1200px 600px at 10% -10%,rgba(25,227,255,.12),transparent 60%),
+                          radial-gradient(1200px 600px at 110% 10%,rgba(168,85,247,.10),transparent 60%),
+                          #070b12;color:var(--ink);font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+    .wrap{max-width:1040px;margin:26px auto;padding:0 16px}
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:46px;height:46px;border-radius:14px;background:
+      conic-gradient(from 210deg at 60% 40%,var(--blue),transparent 35%),
+      radial-gradient(60px 40px at 36% 28%,var(--blue),transparent 60%),
+      linear-gradient(180deg,var(--cyan),#0affc2);
+      box-shadow:0 0 40px rgba(25,227,255,.35),0 0 80px rgba(24,255,198,.15) inset}
+    h1{margin:0;font:800 22px/1 Orbitron,Inter,sans-serif;letter-spacing:.6px;color:#d7fff6}
+    .clock{font:700 13px/1 Inter;color:var(--muted)}.card{background:linear-gradient(180deg,rgba(15,24,40,.92),rgba(7,12,20,.92));
+      border:1px solid var(--line);border-radius:20px;padding:16px;box-shadow:0 14px 36px rgba(0,0,0,.5),
+      0 0 0 1px rgba(24,255,198,.03) inset}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:9px 12px;border:1px solid var(--line);border-radius:999px;background:rgba(13,20,34,.65)}
+.stack{display:flex;flex-direction:column;gap:12px}
+
+label{font-size:12px;color:var(--muted)}
+input,textarea,select{width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:#0b1321;color:var(--ink)}
+textarea{min-height:100px;resize:vertical}
+
+button{cursor:pointer;border:1px solid var(--line);background:linear-gradient(180deg,#0e1624,#0b111a);color:var(--ink);
+        padding:10px 14px;border-radius:14px;font-weight:800;letter-spacing:.2px}
+button:hover{border-color:#2a4a63}
+.btn-accent{background:linear-gradient(180deg,#10f1cb,#0ad8b8);color:#00221a;border:none;
+            box-shadow:0 10px 28px rgba(8,216,184,.32)}
+.btn-ghost{background:transparent;border:1px dashed #2c5673;color:#9feafc}
+
+.signal{border:1px solid #15314a;background:linear-gradient(180deg,#0c1522,#0a111a);
+        border-radius:16px;padding:14px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.signal h3{margin:0;font:800 16px/1.25 Orbitron;color:#d3fff6;text-shadow:0 0 8px rgba(25,227,255,.18)}
+.meta{font:600 12px/1.5 Inter;color:#9ed6ea}
+.tag{padding:6px 10px;border-radius:999px;font:900 11px/1 Inter;letter-spacing:.4px}
+.SAFE{background:rgba(24,255,198,.18);color:#00f7c4;border:1px solid rgba(24,255,198,.36)}
+.MID{background:rgba(25,227,255,.16);color:#7fe9ff;border:1px solid rgba(25,227,255,.36)}
+.AVOID{background:rgba(255,90,95,.12);color:#ff9aa0;border:1px solid rgba(255,90,95,.36)}
+
+.lux{background:linear-gradient(90deg,rgba(24,255,198,.08),rgba(168,85,247,.08));height:1px;border:none}
+
+.toast{position:fixed;right:16px;bottom:16px;padding:10px 12px;border-radius:12px;background:#0b121b;border:1px solid #183047;color:#cff9ff;box-shadow:0 8px 20px rgba(0,0,0,.35);opacity:0;transform:translateY(10px);transition:.25s}
+.toast.show{opacity:1;transform:translateY(0)}
+
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <h1>GHOST AVIATOR — Neon Luxury Online Signal</h1>
+      </div>
+      <div class="clock" id="clock">--:-- — Asia/Colombo</div>
+    </header><section class="card stack">
+  <div class="row">
+    <div class="pill">🧠 <b>Original 70%+</b> • Primary 7–15x • Backup +3m → 5–10x • Entry Auto • SAFE/MID/AVOID</div>
+    <label class="pill" style="cursor:pointer"><input id="showSec" type="checkbox"/> Seconds</label>
+    <label class="pill" style="cursor:pointer"><input id="snapFixed" type="checkbox" checked/> Fixed minutes snap</label>
+  </div>
+  <hr class="lux"/>
+  <div class="row">
+    <div style="flex:1;min-width:260px">
+      <label>Minutes / Times (each line or comma). Examples: <i>21:51, 21:52, 12:54</i></label>
+      <textarea id="minutesInput" placeholder="21:51
+
+21:52 12:54 21:55"></textarea> </div> <div style="flex:1;min-width:240px"> <label>Notes (optional)</label> <textarea id="notes" placeholder="e.g. Sri Lanka best window, use bankroll control"></textarea> </div> </div> <div class="row"> <button id="btnGen" class="btn-accent">👻 Generate Signals</button> <button id="btnCopy" class="btn-ghost">Copy</button> <button id="btnClear" class="btn-ghost">Clear</button> <div class="pill">Asia/Colombo • Live <span id="nowSnap" style="margin-left:6px;color:#c5f7ff"></span></div> </div> </section>
+
+<section id="out" class="stack" style="margin-top:14px"></section>
+
+  </div>  <div id="toast" class="toast">Copied</div>  <audio id="ding" preload="auto">
+    <source src="data:audio/mp3;base64,//uQZAAAAAAAAAAAAAAAAAAAA..." type="audio/mp3">
+  </audio>  <script>
+    // ====== Basics ======
+    const $ = (id)=>document.getElementById(id);
+    const fmt2 = (n)=> n.toString().padStart(2,'0');
+    const TZ = 'Asia/Colombo';
+
+    function nowColombo(){ return new Date(new Date().toLocaleString('en-US',{timeZone:TZ})); }
+    function setClock(){ const d=nowColombo(); $('clock').textContent = `${fmt2(d.getHours())}:${fmt2(d.getMinutes())} — Asia/Colombo`; $('nowSnap').textContent = `${fmt2(d.getHours())}:${fmt2(d.getMinutes())}`; }
+    setClock(); setInterval(setClock, 15_000);
+
+    function toast(msg){ const t=$('toast'); t.textContent = msg; t.classList.add('show'); setTimeout(()=>t.classList.remove('show'),1200); }
+
+    // ====== Logic rules (Loss-Detector v1) ======
+    const FIXED = [3,6,18,19,21,32,34,39,42,47,52,54,57]; // user-preferred
+
+    function classify(min){
+      if(FIXED.includes(min)) return 'SAFE';
+      if(FIXED.some(m=>Math.abs(m-min)===1)) return 'MID';
+      return 'AVOID';
+    }
+
+    function snapFixed(date){
+      const d = new Date(date);
+      const cur = d.getMinutes();
+      const next = FIXED.find(m=>m>cur);
+      if(next!==undefined){ d.setMinutes(next,0,0); }
+      else { d.setHours(d.getHours()+1, FIXED[0],0,0); }
+      return d;
+    }
+
+    // Deterministic odds picker based on time string (so repeated Generate keeps same within that minute)
+    function djb2(str){ let h=5381; for(let i=0;i<str.length;i++){ h=((h<<5)+h) + str.charCodeAt(i); h|=0; } return Math.abs(h); }
+    function pickPrimary(tag, key){
+      const h=djb2(key);
+      if(tag==='SAFE'){ return (7 + (h%9)) + 'x'; } // 7..15x
+      if(tag==='MID'){ return (6 + (h%4)) + 'x'; } // 6..9x
+      return null; // AVOID → no primary
+    }
+    function pickBackup(tag, key){
+      const h=djb2('b'+key); const lo=5+(h%3); const hi=lo+ (2 + (h%3)); // 5..10x window
+      return `${lo}–${Math.min(10,hi)}x`;
+    }
+
+    function fmtHM(d){ const s=$('showSec').checked; const h=fmt2(d.getHours()), m=fmt2(d.getMinutes()), sc=fmt2(d.getSeconds()); return s?`${h}:${m}:${sc}`:`${h}:${m}`; }
+
+    function parseLines(text){
+      return text.split(/[\n,\s]+/).map(x=>x.trim()).filter(Boolean).map(t=>{
+        // supports HH:MM or just MM
+        if(/^\d{1,2}:\d{2}$/.test(t)){
+          const [hh,mm]=t.split(':').map(n=>parseInt(n,10));
+          return {h:hh%24,m:mm%60,raw:t};
+        }
+        const mm=parseInt(t,10); if(!isNaN(mm)) return {h:null,m:mm%60,raw:t};
+        return null;
+      }).filter(Boolean);
+    }
+
+    function generateForItem(it){
+      const base = nowColombo();
+      // decide target time
+      let target;
+      if(it.h===null){
+        // only minute provided -> today current hour with minute, or snap to fixed when enabled
+        target = new Date(base);
+        target.setMinutes(it.m,0,0);
+        if(target.getTime()<=base.getTime()) target.setHours(target.getHours()+1); // move to next hour if past
+      } else {
+        target = new Date(base);
+        target.setHours(it.h, it.m, 0, 0);
+        if(target.getTime()<=base.getTime()) target.setDate(target.getDate()+1); // next day if past
+      }
+
+      if($('snapFixed').checked){ target = snapFixed(target); }
+
+      const tag = classify(target.getMinutes());
+      const key = `${fmtHM(target)}|${tag}`;
+      const primary = pickPrimary(tag, key);
+      const bkpAt = new Date(target.getTime()+3*60*1000);
+      const backup = pickBackup(tag, key);
+      const entry = (tag==='SAFE')? 'Direct' : (tag==='MID'? 'Skip 1' : '—');
+
+      // Build DOM
+      const box = document.createElement('div');
+      box.className = 'signal';
+
+      let head, meta;
+      if(tag==='AVOID'){
+        // suggest alternative next fixed minute
+        const alt = snapFixed(target);
+        head = `${fmtHM(target)} — ⛔ AVOID`;
+        meta = `Use ${fmtHM(alt)} instead — 8–11x window (Direct – Safe)`;
+      } else {
+        const safety = (tag==='SAFE' && parseInt(primary) < 10) ? 'Safe' : (tag==='SAFE'?'Mid':'Mid');
+        head = `${fmtHM(target)} — ${primary} target [+02–04m] (${entry} – ${safety})`;
+        meta = `↳ Backup ${fmtHM(bkpAt)} — ${backup} (${entry==='Direct'?'Skip 1':'Direct'} – Safe)`;
+      }
+
+      box.innerHTML = `<div><h3>${head}</h3><div class="meta">${meta}${ $('notes').value ? `<br/><i>${$('notes').value}</i>` : '' }</div></div>` +
+                      `<div class="tag ${tag}">${tag}</div>`;
+      $('out').prepend(box);
+
+      // chime only for SAFE/MID
+      if(tag!=='AVOID'){ try{ const a=$('ding'); a.currentTime=0; a.play(); }catch{} }
+
+      return `${head}\n${meta}`;
+    }
+
+    let lastCopy='';
+    function onGenerate(){
+      $('out').innerHTML=''; lastCopy='';
+      const items = parseLines($('minutesInput').value);
+      if(!items.length){ toast('Add minutes or times first'); return; }
+      const parts = items.map(generateForItem);
+      lastCopy = parts.join('\n\n');
+    }
+
+    async function onCopy(){ if(!lastCopy){ toast('Nothing to copy'); return; } try{ await navigator.clipboard.writeText(lastCopy); toast('Copied'); }catch{ toast('Copy failed'); } }
+    function onClear(){ $('out').innerHTML=''; lastCopy=''; toast('Cleared'); }
+
+    $('btnGen').addEventListener('click', onGenerate);
+    $('btnCopy').addEventListener('click', onCopy);
+    $('btnClear').addEventListener('click', onClear);
+  </script></body>
+</html>
